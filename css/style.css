@@ -1,0 +1,40 @@
+body {
+    font-family: sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;    
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: large;
+}
+th {
+    background-color: #65bb5d;
+    color: white;
+    width: 170px;
+    height: 30px;
+    text-align: left;
+    padding: 10px;
+    font-size: large;
+}
+td {
+    padding: 0 10px;
+}
+img {
+    height: 25px;
+    padding: 5px;
+}
+.photo {
+    width: 45px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+.checkbox {
+    width: 18px;
+    height: 18px;
+}
+.color {
+    background-color: #e2ebb3;
+}
